@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700;800&display=swap');
+
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { font-family: 'Inter', sans-serif; }
+.font-display { font-family: 'Orbitron', sans-serif; }
+.hero-grid {
+  background-image: linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px),
+                    linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+.gradient-text { background: linear-gradient(100deg, #d8b4fe, #9333ea 60%, #c4b5fd); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.section-pad { padding: 6rem 1.25rem; }
+.section-kicker { color: #c4b5fd; font-size: .7rem; font-weight: 700; letter-spacing: .24em; text-transform: uppercase; }
+.section-title { margin-top: 1rem; font-family: 'Orbitron', sans-serif; font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 800; letter-spacing: -.04em; }
+.nav-link { transition: color .2s ease; }
+.nav-link:hover { color: #c4b5fd; }
+.tag { display: inline-block; border: 1px solid rgba(196,181,253,.2); border-radius: 999px; background: rgba(147,51,234,.1); padding: .4rem .75rem; color: #ddd6fe; font-size: .72rem; }
+.skill-card, .project-card { overflow: hidden; border: 1px solid rgba(255,255,255,.09); border-radius: 1rem; background: linear-gradient(145deg, rgba(35,23,55,.8), rgba(15,12,24,.95)); transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease; }
+.skill-card { padding: 1.6rem; }
+.skill-card:hover, .project-card:hover { transform: translateY(-6px); border-color: rgba(196,181,253,.5); box-shadow: 0 18px 45px rgba(76,29,149,.15); }
+.project-image { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-bottom: 1px solid rgba(255,255,255,.08); }
+.video-frame { padding: .75rem; border: 1px solid rgba(196,181,253,.25); border-radius: 1rem; background: rgba(35,23,55,.45); }
+@media (max-width: 640px) {
+  .section-pad { padding-top: 4.5rem; padding-bottom: 4.5rem; }
+}
